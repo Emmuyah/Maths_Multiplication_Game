@@ -1,0 +1,61 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />           
+    <title>Maths Multiplication Game</title>
+    <link rel="stylesheet" href="styles.css" />     
+    </head>
+    <body>
+    <h1>Welcome to Your Maths Game</h1>  
+    <div id="container">
+        <div id="level">
+            Level: <span id="levelvalue">1</span>
+        </div>
+        <div id="score">
+            Score: <span id="scorevalue">0</span>
+        </div>
+        <div id="correctAnswer">
+            Correct Answer! Well Done.
+        </div>
+        <div id="wrongAnswer">
+            Wrong Answer! Try Again.
+        </div>
+        <div id="question">
+         
+        </div>
+        <div id="levelUpBox">
+            <h2>🎉 Congratulations! 🎉</h2>
+            <p>You have completed Level <span id="currentLevelDisplay"></span>!</p>
+            <p>Click below to start Level <span id="nextLevelDisplay"></span>.</p>
+        
+            <button id="startNextLevelBtn">Start Next Level</button>
+        </div>
+
+        <div id="instruction" >
+            Click here for the correct answer
+        </div>
+        <div id="choices">
+            <div id="box1" class="box"></div>
+            <div id="box2" class="box"></div>
+            <div id="box3" class="box"></div>
+            <div id="box4" class="box"></div>
+        </div>
+
+        <div id="startGame">
+            Start Game
+        </div>
+        <div id="timeremaining">
+            Time Remaining:  <span id="timeremainingvalue">60</span> sec
+        </div>
+        <div id="gameOver">
+            
+        </div>
+        <script src="javascript.js"></script>
+
+    </div>
+
+    </body>
+</html>

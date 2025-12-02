@@ -1,0 +1,198 @@
+
+html {
+    height: 100%;
+    background: radial-gradient(circle, lavender, lightblue);
+}
+
+h1{
+    text-align: center;
+    color: rgb(23, 83, 234);
+    font-size: 3rem;
+    margin-top: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;   
+}
+
+#container {
+    height: 420px;
+    width: 700px;
+    background-color: rgb(61, 128, 237);
+    margin: 80px auto;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 5px 5px 0px 0px rgba(8, 55, 95, 0.2) ;
+    position: relative;
+}
+#level {
+    /* font-size: 20px; */
+    background-color: rgb(91, 207, 211);
+    position: absolute;
+    left: 320px;
+    font-size: 20px;
+    padding: 11px;
+    margin-bottom: 30px;
+    border-radius: 10px;        
+    box-shadow: 4px 4px 0px 0px rgba(8, 55, 95, 0.2);
+}
+
+#levelUpBox {
+    display: none;
+    text-align: center;
+    background-color: #4dddc8;
+    padding: 20px;
+    border-radius: 15px;
+    width: 60%;
+    margin: 20px auto;
+    color: #1d3557;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#startNextLevelBtn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#score {
+    /* font-size: 20px; */
+    background-color: rgb(91, 207, 211);
+    position: absolute;
+    left: 640px;
+    font-size: 20px;
+    padding: 11px;
+    border-radius: 10px;        
+    box-shadow: 4px 4px 0px 0px rgba(8, 55, 95, 0.2);
+}
+
+#correctAnswer {
+    position: absolute;
+    left: 250px;
+    top: 20px;
+    font-size: 20px;
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    display: none;
+}
+
+#wrongAnswer {
+    position: absolute;
+    left: 250px;
+    top: 20px;
+    font-size: 20px;
+    background-color: rgb(186, 60, 66);
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    display: none;
+}
+
+#question  {
+    width: 550px;
+    height: 150px;
+    margin: 50px auto 10px auto;
+    background-color: rgb(84, 151, 219);
+    border-radius: 10px;        
+    box-shadow: 4px 4px 0px 0px rgba(8, 55, 95, 0.2);
+    font-size: 100px;
+    text-align: center;
+    color: white;
+    font-family: cursive, sans-serif;
+}
+
+#instruction {
+    width: 550px;
+    height: 50px;
+    background-color: rgb(78, 186, 175);
+    text-align: center;
+    font-size: 20px;
+    color: white;
+    margin: 10px auto;
+    text-align: center;
+    line-height: 45px; 
+    border-radius: 10px;        
+    box-shadow: 4px 4px 0px 0px rgba(6, 96, 176, 0.2);
+    cursor: pointer;
+}
+
+#choices {
+    width: 550px;
+    height: 100px;
+    margin: 5px auto;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: rgb(91, 207, 211) ;
+    float: left;
+    margin-right: 48px;
+    border-radius: 10px;        
+    box-shadow: 4px 4px 0px 0px rgba(8, 55, 95, 0.2);
+    text-align: center;
+    font-size: 25px;
+    line-height: 100px;
+    color: rgb(94, 91, 94);
+    transition: all 0.3s ease;
+}
+
+.box:hover {
+    background-color: rgb(186, 198, 218);
+    cursor: pointer;
+    color: black;
+    box-shadow: 4px 2px 2px 5px rgba(43, 4, 99, 0.2);
+}
+
+#box4 {
+    margin-right: 0;
+}
+
+#startGame {
+    position: absolute;
+    bottom: 10px;
+    left: 310px;
+    padding: 10px 10px;
+    background-color: rgb(111, 140, 214);
+    color: white;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;        
+    box-shadow: 4px 4px 0px 0px rgba(8, 55, 95, 0.2);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+#startGame:hover {
+    background-color: rgb(39, 92, 216);
+}   
+
+#timeremaining {
+    width:200px;
+    height: 20px;
+    font-size: 20px;
+    position: absolute; 
+    top: 410px;
+    left: 510px;
+    background-color: rgb(85, 205, 139);
+    padding: 10px;
+    border-radius: 10px;        
+    box-shadow: 4px 4px 0px 0px rgba(18, 23, 12, 0.2);
+    display: none;
+}
+
+#gameOver {
+    width: 450px;
+    height: 150px;
+    background: linear-gradient(rgb(145, 74, 29), rgb(162, 123, 50), rgb(126, 39, 39));
+    position: absolute;
+    top: 70px;
+    left: 95px;
+    text-align: center;
+    border-radius: 10px;
+    color: white;
+    font-size: 40px;
+    padding: 50px;
+    display: none;
+}
